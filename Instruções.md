@@ -1,14 +1,13 @@
 **TODO:**
 - [ ] acesso ao app
-  - [ ] print da página toda em um navegador desktop
-  - [ ] como rodar localmente se o site não estiver disponível
+    - [ ] print da página toda em um navegador desktop
+    - [ ] como rodar localmente se o site não estiver disponível
 - [ ] definições regulares
-  - [ ] print de um exemplo na interface de projeto
-  - [ ] limitações do formato de regex
-  - [ ] adicionar vs editar
-  - [ ] `fragmento` vs `token` vs `separador`
+    - [ ] print de um exemplo da interface de projeto
+    - [ ] explicar formato de regex (e as limitações)
+    - [ ] `fragmento` vs `token` vs `separador`
 - [ ] execução do lexer
-  - [ ] print de exemplo na interface de execucao
-  - [ ] prioridade dos tokens
-  - [ ] erros na tabela de símbolos
+    - [ ] print de exemplo da interface de execucao
+    - [ ] prioridade dos tokens
+    - [ ] erros na tabela de símbolos
 - [ ] persistência de projetos
