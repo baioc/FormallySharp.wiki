@@ -1,5 +1,3 @@
-# Instruções de uso
-
 **TODO:**
 - [ ] acesso ao app
   - [ ] print da página toda em um navegador desktop
