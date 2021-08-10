@@ -4,6 +4,7 @@
   - [ ] como rodar localmente se o site não estiver disponível
 - [ ] definições regulares
   - [ ] print de um exemplo na interface de projeto
+  - [ ] limitações do formato de regex
   - [ ] adicionar vs editar
   - [ ] `fragmento` vs `token` vs `separador`
 - [ ] execução do lexer
