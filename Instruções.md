@@ -1,6 +1,6 @@
 **TODO:**
 - [ ] acesso ao app
-    - [ ] print da página toda em um navegador desktop
+    - [X] print da página toda em um navegador desktop
     - [ ] como rodar localmente se o site não estiver disponível
 - [ ] definições regulares
     - [ ] print de um exemplo da interface de projeto
@@ -12,3 +12,5 @@
     - [ ] exemplificar prioridade dos tokens
     - [ ] erros na tabela de símbolos
 - [ ] persistência de projetos
+
+![www.formallysharp.codes](https://user-images.githubusercontent.com/27034173/129140042-eeba5460-0aa3-4b1c-9a58-8b948beccafe.png)
