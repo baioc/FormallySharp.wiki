@@ -40,4 +40,5 @@
 # Persistência
 > É possível salvar as Especificações Léxicas, através dos botões "abrir" e "salvar" da parte superior direita da aplicação.  
 > Se você acessar pelo link existe um exemplo com nome "Poly" para ser acessado, como pode ser visto a seguir:  
-![persistencia](https://user-images.githubusercontent.com/42824191/129278039-abe6ea13-0cc4-4431-9f0b-4d67a401287a.png)
+![persistencia](https://user-images.githubusercontent.com/42824191/129278039-abe6ea13-0cc4-4431-9f0b-4d67a401287a.png)  
+> **OBS:** Por favor não sobrescrevam o Poly! :smile: 
