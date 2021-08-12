@@ -45,4 +45,7 @@
 > O cadastro de Fragmento são Regex intermediários que serão utilizados na construção de tokens, podendo usar as regras normais de Regex.  
 > O cadastro de separador são Regex que irão identificar padrões a serem ignorados, como quebra de linha, espaço em branco, comentários. Como por exemplo para quebra de linha:  
 > `(\n|\r\n)`  
+> Após a inserção basta clicar em adicionar.  
+> Para atualizar algum regex já incluído basta digitar o nome atribuído a ele e alterar a sua regex (o botão de adicionar passará a ser de edição), como pode ser visto na imagem a seguir.  
+![Alt Text](/.github/images/editar.png)
 > **OBS:** Quando inserido um Fragmento dentro de um Token, e este Fragmento for editado o Token não irá ser atualizado. Por tanto será necessário apagar o Token e inserir ele novamente.  
