@@ -1,8 +1,3 @@
-
-- [ ] persistência de projetos
-
-![www.formallysharp.codes](https://user-images.githubusercontent.com/27034173/129140042-eeba5460-0aa3-4b1c-9a58-8b948beccafe.png)
-
 # Acesso ao App
 1. Através do site http://www.formallysharp.codes/
 2. Caso o site esteja indisponível ou você queira subir localmente seguir os seguintes passos:  
