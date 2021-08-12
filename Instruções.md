@@ -17,6 +17,6 @@
 
 # Acesso ao App
 1. Através do site http://www.formallysharp.codes/
-2. Caso o site esteja indisponível ou você queira subir localmente seguir os seguintes passos:
+2. Caso o site esteja indisponível ou você queira subir localmente seguir os seguintes passos:  
 > 1. Fazer o git clone do respositório https://github.com/baioc/FormallySharp
 `git clone https://github.com/baioc/FormallySharp.git`
