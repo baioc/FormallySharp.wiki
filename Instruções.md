@@ -47,5 +47,5 @@
 > `(\n|\r\n)`  
 > Após a inserção basta clicar em adicionar.  
 > Para atualizar algum regex já incluído basta digitar o nome atribuído a ele e alterar a sua regex (o botão de adicionar passará a ser de edição), como pode ser visto na imagem a seguir.  
-![Alt Text](/.github/images/editar.png)
+![editar](https://user-images.githubusercontent.com/42824191/129277167-4871b3e9-303c-4d73-a12f-0f792f2c42b2.png)
 > **OBS:** Quando inserido um Fragmento dentro de um Token, e este Fragmento for editado o Token não irá ser atualizado. Por tanto será necessário apagar o Token e inserir ele novamente.  
