@@ -21,9 +21,9 @@
 > 1. Baixar os arquivos do respositório https://github.com/baioc/FormallySharp  
 > `git clone https://github.com/baioc/FormallySharp.git`  
 > 2. Instalar as seguintes dependências:
-> * [.NET Core SDK](https://www.microsoft.com/net/download) 5.0 or higher
+> * [.NET Core SDK](https://www.microsoft.com/net/download) 5.0 ou superior
 > * [ASP.NET Core Runtime](https://dotnet.microsoft.com/apps/aspnet)
-> * [Node LTS](https://nodejs.org/en/download/), including NPM
+> * [Node LTS](https://nodejs.org/en/download/), incluindo o NPM
 > 3. Na pasta raiz do projeto rodar os seguintes comandos  
 > `dotnet tool restore`  
 > `dotnet run`  
@@ -39,5 +39,9 @@
 > Assim como para o operador fecho de Kleene, o mesmo deve estar logo após o fechamento dos parênteses, como por exemplo:  
 > `(a)*`  
 > `(([0-9]|ab)|[A-Z])*`  
-> O cadastro de fragmento são Regex intermediários que serão utilizados na construção de tokens, e estes deverão ser incluídos dentro de colchetes. Supondo A e B fragmentos, temos o exemplo:  
+# Tipos de Regex (Token, Fragmento e Separado)  
+> O cadastro de Token pode ser realizado inserindo diretamente uma regra Regex ou através da inclusão de Fragmentos, o qual deverão estar dentro de colchetes. Supondo A e B fragmentos, temos o exemplo:  
 > `({A}|{B})`  
+> O cadastro de Fragmento são Regex intermediários que serão utilizados na construção de tokens, podendo usar as regras normais de Regex.  
+> O cadastro de separador são Regex que irão identificar padrões a serem ignorados, como quebra de linha, espaço em branco, comentários. Como por exemplo para quebra de linha:  
+> `(\n|\r\n)`  
