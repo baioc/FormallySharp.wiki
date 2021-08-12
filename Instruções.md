@@ -6,8 +6,9 @@
     - [ ] print de um exemplo da interface de projeto
     - [ ] explicar formato de regex (e as limitações)
     - [ ] `fragmento` vs `token` vs `separador`
+    - [ ] mencionar limitação de edição de fragmentos
 - [ ] execução do lexer
     - [ ] print de exemplo da interface de execucao
-    - [ ] prioridade dos tokens
+    - [ ] exemplificar prioridade dos tokens
     - [ ] erros na tabela de símbolos
 - [ ] persistência de projetos
