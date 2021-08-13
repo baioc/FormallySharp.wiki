@@ -1,6 +1,6 @@
 ## Acesso à aplicação
 
-O trabalho pode ser testado diretamente através do navegador (desktop ou mobile), basta acessar o site [www.formallysharp.codes](http://www.formallysharp.codes/)
+O trabalho pode ser testado online, em navegadores desktop ou mobile, basta acessar o site [www.formallysharp.codes](http://www.formallysharp.codes/)
 ![www.formallysharp.codes](https://user-images.githubusercontent.com/27034173/129140042-eeba5460-0aa3-4b1c-9a58-8b948beccafe.png)
 
 Caso o site esteja indisponível, ou por outro motivo você queira rodá-lo localmente, basta seguir os seguintes passos:
@@ -42,7 +42,7 @@ Caso o site esteja indisponível, ou por outro motivo você queira rodá-lo loca
 * Fragmentos podem ser inseridos dentro de outras regras, bastando referenciar seu nome entre colchetes. Supondo A e B fragmentos, temos o exemplo:
 > `({A}|{B})`
 * As regras de sintaxe da definição de fragmentos é igual à dos tokens e separadores, com a exceção de que fragmentos não podem incluir fragmentos.
-* Para alterar uma definição adicionada anteriormente, basta digitar o nome atribuído a ele e alterar a sua regex (o botão de adicionar passará a ser de edição), como pode ser visto na imagem a seguir:<br/>
+* Para alterar uma definição adicionada anteriormente, basta digitar o nome atribuído a ele e alterar a sua regex (o botão de adicionar passará a ser de edição):<br/>
 ![editar](https://user-images.githubusercontent.com/42824191/129277167-4871b3e9-303c-4d73-a12f-0f792f2c42b2.png)
 * Para que os Fragmentos, Tokens e Separadores tenham efeito no Lexer é necessário clicar no botão "Gerar Analisador Léxico".
 * **OBS:** Quando um fragmento é inserido/referenciado dentro de outro padrão, edições (ou mesmo remoção) do fragmento não serão propagadas aos padrões nos quais ele foi incluído. Será necessário re-inserir o token em questão para atualizá-lo.
@@ -52,11 +52,13 @@ Caso o site esteja indisponível, ou por outro motivo você queira rodá-lo loca
 
 * Para executar a análise léxica sobre uma string, basta gerar o lexer e inserir a string de teste no campo de entrada:
 ![lexer](https://user-images.githubusercontent.com/42824191/129277689-ab361e8a-a31b-4e9a-8e8b-0c57c34bc8bd.png)
-* O analisador léxico vai gerar a tabela de símbolos, indicando Token, Lexema e a Posição do mesmo.
+* O analisador léxico vai automaticamente gerar a tabela de símbolos, indicando Token, Lexema e a Posição do mesmo.
 * O lexer para de processar a entrada ao encontrar um erro léxico, que ele indica junto à tabela.
 * Quando mais de um padrão se encaixa com um lexema, a prioridade é dada aos tokens (sobre os separadores).
-* Se múltiplos tokens reconhecerem a mesma parte da entrada, a preferência é dada àquele que mais consome a entrada. Seja uma string de entrada `aab`, o token `aab` tem preferência sobre tokens `aa` e `b`.
-* Para alterar o comportamento anterior, as setas para cima e para baixo na interface alteram a prioridade dos tokens (mais para cima implica maior prioridade). Com isso, é possível fazer com que um padrão de palavra reservada `if` tenha preferência sobre um padrão genérico `([a-z])*`, por exemplo.
+* Se múltiplos tokens reconhecerem a mesma parte da entrada, a preferência é dada àquele que mais consome a entrada.
+> Seja uma string de entrada `aab`, o token `aab` tem preferência sobre tokens `aa` e `b`.
+* Para alterar o comportamento anterior, as setas para cima e para baixo na interface alteram a prioridade dos tokens (mais para cima implica maior prioridade).
+> Com isso, é possível fazer com que um padrão de palavra reservada `if` tenha preferência sobre um padrão genérico `([a-z])*`, por exemplo.
 
 
 ## Persistência
@@ -66,4 +68,4 @@ Caso o site esteja indisponível, ou por outro motivo você queira rodá-lo loca
 ![persistencia](https://user-images.githubusercontent.com/42824191/129278039-abe6ea13-0cc4-4431-9f0b-4d67a401287a.png)<br/>
 > **OBS:** Por favor não sobrescrevam o Poly! :smile:
 * **Atenção!** Não nos responsabilizamos por quaisquer informações armazenadas na forma de projetos de linguagem. Nunca insira dados confidenciais.
-* Qualquer um pode acessar e sobre-escrever projetos, basta conhecer o seu identificador. Portanto, não nos responsabilizamos por perdas de informações.
+* Qualquer um pode acessar e sobrescrever projetos, basta conhecer o seu identificador. Portanto, não nos responsabilizamos por perdas de informações.
