@@ -1,7 +1,10 @@
 ## Acesso à aplicação
 
 O trabalho pode ser testado online, em navegadores desktop ou mobile, basta acessar o site [www.formallysharp.codes](http://www.formallysharp.codes/)
-![www.formallysharp.codes](https://user-images.githubusercontent.com/27034173/129140042-eeba5460-0aa3-4b1c-9a58-8b948beccafe.png)
+
+|Lexer|Parser|
+|---|---|
+| ![poly](https://user-images.githubusercontent.com/27034173/129140042-eeba5460-0aa3-4b1c-9a58-8b948beccafe.png) | ![calc](https://user-images.githubusercontent.com/27034173/133954409-d50c6a9b-7f58-48c5-a507-dcabaeba5b95.png) |
 
 Caso o site esteja indisponível, ou por outro motivo você queira rodá-lo localmente, basta seguir os seguintes passos:
 1. Baixar um [pacote do código fonte](https://github.com/baioc/FormallySharp/releases/latest) ou clonar o [repositório do GitHub](https://github.com/baioc/FormallySharp):
@@ -61,11 +64,32 @@ Caso o site esteja indisponível, ou por outro motivo você queira rodá-lo loca
 > Com isso, é possível fazer com que um padrão de palavra reservada `if` tenha preferência sobre um padrão genérico `([a-z])*`, por exemplo.
 
 
+## Gramática e Parser LL(1)
+
+Quando o analisador léxico não encontra erros na entrada, a caixa de texto fica **amarela** enquanto não houver um analisador sintático, este podendo ser gerado a partir de uma gramática LL(1) definida na aba **Sintaxe**:
+
+![tabs](https://user-images.githubusercontent.com/27034173/133954750-81ea23c2-5e69-4818-9f2c-49afc59b639b.png)
+
+Regras de produção da gramática devem ser adicionadas uma a uma, sempre com um `<NaoTerminal>` na cabeça da produção e um corpo contendo uma sequência (**separada por espaços**), de `<NaoTerminais>` e `Terminais`, onde cada símbolo não-terminal deve se referir a um não-terminal já existente e cada símbolo terminal deve ser o nome de um `token` criado na etapa de análise léxica.
+
+> O não terminal especial que indica a palavra vazia (ε) é representado pelo corpo de produção `&`
+
+Além do botão de remover uma regra, a interface de projeto de sintaxe inclui indicadores do símbolo inicial da gramática.
+
+![first_first](https://user-images.githubusercontent.com/27034173/133955408-82eb1c73-5ec2-434a-a313-643ea4a94ec4.png)
+
+> No exemplo acima, vemos um exemplo de não-terminal inicial com múltiplas produções, em BNF: `<S> ::= <E> | <E> a`
+
+Depois de gerar o analisador sintático, a caixa de texto será marcada em **vermelho** ou **verde**, respectivamente se a entrada for rejeitada ou aceita pela linguagem formal definida.
+
+**OBS:** O sistema só aceita gramáticas LL(1) sem recursão à esquerda e já fatoradas. Se as produções não respeitarem essa restrição, a tabela de análise gerada vai destacar os conflitos LL(1) detectados. 
+
+
 ## Persistência
 
 * É possível salvar e carregar projetos de linguagem formal, através dos botões "abrir" e "salvar" na parte superior direita da aplicação.
-> Utilizando o seu navegador, você poderá ver um projeto exemplo com identificador "poly", como na imagem a seguir:
+> Utilizando o seu navegador, você poderá ver projetos exemplo com os identificadores "poly" ou "calc", como na imagem a seguir:
 ![persistencia](https://user-images.githubusercontent.com/42824191/129278039-abe6ea13-0cc4-4431-9f0b-4d67a401287a.png)<br/>
-> **OBS:** Por favor não sobrescrevam o Poly! :smile:
+> **OBS:** Por favor não sobrescrevam os exemplos! :smile:
 * **Atenção!** Não nos responsabilizamos por quaisquer informações armazenadas na forma de projetos de linguagem. Nunca insira dados confidenciais.
 * Qualquer um pode acessar e sobrescrever projetos, basta conhecer o seu identificador. Portanto, não nos responsabilizamos por perdas de informações.
